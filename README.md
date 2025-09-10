@@ -23,7 +23,7 @@ A complete CRUD application built with Node.js, Express.js, and MySQL for managi
 ## 📁 Project Structure
 
 ```
-student-course-crud/
+wk-8-database-design-assignment/
 ├── src/
 │   ├── config/
 │   │   └── database.js
@@ -58,7 +58,7 @@ student-course-crud/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/student-course-crud.git
+git clone https://github.com/Washington-NKE/wk-8-database-design-assignment.git
 cd student-course-crud
 ```
 
